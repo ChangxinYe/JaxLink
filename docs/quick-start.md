@@ -2,7 +2,9 @@
 
 # JaxLink quick start
 
-Download `JaxLink-win-x64.zip` from [Releases](https://github.com/ChangxinYe/JaxLink/releases) and extract it to its own folder. Read the license and privacy notice, then run `JaxLink.exe`. Only connect to devices you have permission to manage. The current client uses Simplified Chinese.
+Download and run `JaxLink-Setup-x64.exe` from [Releases](https://github.com/ChangxinYe/JaxLink/releases). Review the license and privacy notice, install for your Windows user account and open JaxLink from the Start menu. Only connect to devices you have permission to manage. The current client uses Simplified Chinese.
+
+Before upgrading, finish transfers and exit JaxLink. Run the new installer to update. Uninstalling through Windows Settings leaves local profiles and saved credentials intact. See **关于 JaxLink → 隐私说明** (About → Privacy) for cleanup instructions.
 
 ## Connect to Ubuntu
 

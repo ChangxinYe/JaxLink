@@ -4,7 +4,7 @@
 
 ## 0.1.0 · Preview / 测试版
 
-Windows x64 · `JaxLink-win-x64.zip`
+Windows x64 · `JaxLink-Setup-x64.exe`
 
 | English | 简体中文 |
 | --- | --- |

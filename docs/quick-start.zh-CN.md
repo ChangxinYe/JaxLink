@@ -2,7 +2,9 @@
 
 # JaxLink 快速上手
 
-从 [Releases](https://github.com/ChangxinYe/JaxLink/releases) 获取 `JaxLink-win-x64.zip`，解压到独立文件夹。阅读使用许可和隐私说明后，运行 `JaxLink.exe`。仅连接你有权管理的设备。
+从 [Releases](https://github.com/ChangxinYe/JaxLink/releases) 下载并运行 `JaxLink-Setup-x64.exe`。阅读使用许可与隐私说明，按向导为当前 Windows 用户安装。打开开始菜单中的 JaxLink。仅连接你有权管理的设备。
+
+升级前请先完成传输并退出 JaxLink，再运行新版安装程序。从 Windows 设置中的“已安装的应用”卸载时，本机配置和 Windows 凭据管理器中保存的密码会保留。清理方法见「关于 JaxLink」中的「隐私说明」。
 
 ## 连接 Ubuntu
 

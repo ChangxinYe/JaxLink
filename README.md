@@ -21,8 +21,8 @@ JaxLink remembers how to reach each server. Pick an Ubuntu host and open its des
 
 **Preview 0.1.0** · Windows x64 · Simplified Chinese interface · No JaxLink account required
 
-1. Open [Releases](https://github.com/ChangxinYe/JaxLink/releases). Under **Assets**, choose **`JaxLink-win-x64.zip`** when available. The source archives only contain documentation.
-2. Extract the entire ZIP. Review `EULA.txt` and `PRIVACY.txt`, then run `JaxLink.exe`. Keep the other files in the same folder.
+1. Open [Releases](https://github.com/ChangxinYe/JaxLink/releases) and download **`JaxLink-Setup-x64.exe`** under **Assets**. The optional `.sha256` file is a checksum, not an installer.
+2. Run the installer, review the license and privacy notice, and follow the prompts. Open **JaxLink** from the Start menu.
 3. Select **添加服务器** (Add server), save a profile and click **检测连接** (Test connection). The [illustrated guide](docs/quick-start.md) maps the Chinese controls to English.
 
 | What you want to do | What the remote machine needs |
