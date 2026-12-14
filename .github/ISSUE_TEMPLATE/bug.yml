@@ -1,0 +1,62 @@
+name: Bug report / 问题反馈
+description: Report a problem with JaxLink. 反馈连接、传输或界面问题。
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Public form / 公开反馈** · English or Chinese is welcome. 支持中文或英文。
+        Do not share credentials, real addresses, backups or raw logs. Crop or redact screenshots first.
+        切勿上传密码、真实地址、配置备份或原始日志；截图请先打码。
+  - type: input
+    id: version
+    attributes:
+      label: JaxLink version / 软件版本
+      description: See About JaxLink / 查看「关于 JaxLink」
+      placeholder: "0.1.0"
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Windows client and remote OS / 本机和远端系统
+      placeholder: Windows 11 x64, Ubuntu 22.04
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Affected feature / 功能模块
+      options:
+        - Remote desktop / 远程桌面
+        - SSH / 终端或隧道
+        - Ubuntu setup / 一键准备
+        - SFTP / 文件传输
+        - Direct transfer / 服务器直传
+        - Profiles and backups / 配置与备份
+        - Other / 其他
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce / 复现步骤
+      placeholder: |
+        1.
+        2.
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Expected and actual results / 预期和实际结果
+      description: You can paste selected lines from the diagnostic preview in About. 可选填「关于」中脱敏诊断预览的相关行。
+    validations:
+      required: true
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy / 隐私确认
+      options:
+        - label: I removed private information from the text and attachments. 我已移除正文和附件中的敏感信息。
+          required: true

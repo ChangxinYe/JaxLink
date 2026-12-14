@@ -1,0 +1,46 @@
+[Home](../README.md) · [简体中文](quick-start.zh-CN.md)
+
+# JaxLink quick start
+
+Download `JaxLink-win-x64.zip` from [Releases](https://github.com/ChangxinYe/JaxLink/releases) and extract it to its own folder. Read the license and privacy notice, then run `JaxLink.exe`. Only connect to devices you have permission to manage. The current client uses Simplified Chinese.
+
+## Connect to Ubuntu
+
+Suppose you normally use `ssh -p 2222 demo@lab.example.org`. Replace these sample values with your own.
+
+1. Choose **添加服务器** (Add server) and Linux / Ubuntu. Paste the SSH command under **粘贴 SSH 信息，自动识别**, then choose **自动识别并填写** (Fill from command). Keep passwords out of the clipboard.
+2. Check the address (`lab.example.org`), SSH port (`2222`) and user (`demo`). For port mapping, use the external SSH port reachable from your PC. If xrdp runs on the SSH host, its RDP target is typically `127.0.0.1:3389`.
+3. Save, select the server and choose **检测连接** (Test connection). Verify the host fingerprint with the administrator through a trusted channel. Stop if it does not match.
+4. Choose **连接桌面** (Connect desktop). Sign in separately in the Remote Desktop window. JaxLink does not pass the SSH password to the desktop login screen.
+
+![Connection and setup controls](../images/servers.png)
+
+**Missing components?** The connection test is read-only. **一键准备** (Prepare Ubuntu) can install packages, start services or change session settings. Review the plan and obtain authorization before confirming. File transfers do not require a desktop.
+
+**Disconnecting:** Close the desktop window and select **断开 / 取消** to release the SSH tunnel. Disconnecting does not sign you out. To reload desktop settings, save your work and sign out on the remote desktop first.
+
+## Connect to Windows
+
+- **Direct RDP:** If the remote PC accepts RDP and is reachable, choose Windows and **直接 RDP**. Enter its address and RDP port. SSH is optional. Sign in and disconnect in the Windows Remote Desktop client.
+- **SSH tunnel:** Choose **通过 SSH 隧道**. Supply the SSH endpoint and username, plus the RDP target as seen from the server. SSH must allow forwarding. JaxLink does not enable Windows services for you.
+- **Shell and files:** These require SSH settings even for a direct RDP profile. **SSH 终端** opens the system SSH client, which can ask for credentials and fingerprint verification separately.
+
+## Move files
+
+Choose **文件传输** (File transfer). The left pane is local; the right pane is remote. Open the destination folder, then select files or folders on the other side. Choose **上传选中项** (Upload) or **下载选中项** (Download). Use **暂停** (Pause), **继续** (Resume), **取消任务** (Cancel) or **重试** (Retry) in the queue. Closing the transfer window cancels unfinished jobs.
+
+![SFTP browser with the transfer queue](../images/transfer.png)
+
+Remote items moved using **删除（可还原）** still occupy space. Open **回收区** (Recovery area) in the original directory to restore them. Resolve any name conflicts first.
+
+## Direct transfer
+
+Choose **服务器直传** and connect to two Linux servers. Open the folders and select the source items. Use the arrow pointing toward the destination. Check the receiving host, path and temporary listening port before starting.
+
+Both hosts need SSH, SFTP, permission to run commands and Python 3.8+ with SSL support. The sender must reach the receiving port directly. Being able to reach both servers from your PC does not guarantee this. There is no automatic fallback through your PC.
+
+## Backups and feedback
+
+Choose **导出配置** (Export profiles) and keep the backup password safe. On the new PC, select **导入配置** (Import profiles) and open the encrypted `.jaxlink` file. Duplicate connections are skipped. Passwords, trusted host keys and setup records are not transferred.
+
+For help, check **关于 JaxLink** (About) for the version and diagnostic preview, then [report a problem](https://github.com/ChangxinYe/JaxLink/issues/new/choose). Reports are public. Never include secrets, raw connection commands or screenshots with real addresses.
