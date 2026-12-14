@@ -7,7 +7,10 @@
   <b>English</b> · <a href="README.zh-CN.md">简体中文</a>
 </p>
 <p align="center">
-  <a href="https://github.com/ChangxinYe/JaxLink/releases"><b>Download for Windows x64</b></a> ·
+  <a href="https://github.com/ChangxinYe/JaxLink/releases/latest/download/JaxLink-Setup-x64.exe"><img src="images/download.svg" width="286" alt="Download for Windows x64 (.exe)"></a>
+</p>
+<p align="center">
+  <a href="https://github.com/ChangxinYe/JaxLink/releases/latest">Release notes</a> ·
   <a href="docs/quick-start.md">Quick start</a> ·
   <a href="CHANGELOG.md">Changelog</a> ·
   <a href="https://github.com/ChangxinYe/JaxLink/issues/new/choose">Feedback</a>
@@ -21,7 +24,7 @@ JaxLink remembers how to reach each server. Pick an Ubuntu host and open its des
 
 **Preview 0.1.0** · Windows x64 · Simplified Chinese interface · No JaxLink account required
 
-1. Open [Releases](https://github.com/ChangxinYe/JaxLink/releases) and download **`JaxLink-Setup-x64.exe`** under **Assets**. The optional `.sha256` file is a checksum, not an installer.
+1. Download [**JaxLink-Setup-x64.exe**](https://github.com/ChangxinYe/JaxLink/releases/latest/download/JaxLink-Setup-x64.exe) directly.
 2. Run the installer, review the license and privacy notice, and follow the prompts. Open **JaxLink** from the Start menu.
 3. Select **添加服务器** (Add server), save a profile and click **检测连接** (Test connection). The [illustrated guide](docs/quick-start.md) maps the Chinese controls to English.
 

@@ -7,7 +7,10 @@
   <a href="README.md">English</a> · <b>简体中文</b>
 </p>
 <p align="center">
-  <a href="https://github.com/ChangxinYe/JaxLink/releases"><b>下载 Windows x64 版</b></a> ·
+  <a href="https://github.com/ChangxinYe/JaxLink/releases/latest/download/JaxLink-Setup-x64.exe"><img src="images/download.zh-CN.svg" width="286" alt="下载 Windows x64 版 (.exe)"></a>
+</p>
+<p align="center">
+  <a href="https://github.com/ChangxinYe/JaxLink/releases/latest">版本说明</a> ·
   <a href="docs/quick-start.zh-CN.md">快速上手</a> ·
   <a href="CHANGELOG.md">更新日志</a> ·
   <a href="https://github.com/ChangxinYe/JaxLink/issues/new/choose">反馈问题</a>
@@ -21,7 +24,7 @@
 
 **0.1.0 测试版** · Windows x64 · 简体中文界面 · 无需注册
 
-1. 打开 [Releases](https://github.com/ChangxinYe/JaxLink/releases)，在 **Assets** 下下载 **`JaxLink-Setup-x64.exe`**。普通用户只需下载这个文件，`.sha256` 文件仅供校验。
+1. 直接下载 [**JaxLink-Setup-x64.exe**](https://github.com/ChangxinYe/JaxLink/releases/latest/download/JaxLink-Setup-x64.exe)。普通用户只需下载这个文件。
 2. 双击安装程序，阅读许可协议与隐私说明，按照向导安装。从开始菜单打开 **JaxLink**。
 3. 点击「添加服务器」，保存后点击「检测连接」。不知道端口怎么填？查看[图文指南](docs/quick-start.zh-CN.md)。
 
