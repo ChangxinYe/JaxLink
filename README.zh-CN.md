@@ -22,11 +22,13 @@
 
 ## 第一次使用
 
-**0.1.0 测试版** · Windows x64 · 简体中文界面 · 无需注册
+**0.1.1 测试版** · Windows x64 · 简体中文界面 · 无需注册
 
 1. 直接下载 [**JaxLink-Setup-x64.exe**](https://github.com/ChangxinYe/JaxLink/releases/latest/download/JaxLink-Setup-x64.exe)。普通用户只需下载这个文件。
 2. 双击安装程序，阅读许可协议与隐私说明，按照向导安装。从开始菜单打开 **JaxLink**。
 3. 点击「添加服务器」，保存后点击「检测连接」。不知道端口怎么填？查看[图文指南](docs/quick-start.zh-CN.md)。
+
+**从 0.1.0 升级？** 完成传输并退出 JaxLink，运行新版安装程序，核对当前版本和目标版本后点击「立即更新」。本机配置和已保存的凭据都会保留。
 
 | 你想做什么 | 远端需要准备什么 |
 | --- | --- |
@@ -40,7 +42,7 @@
 
 ![双栏文件管理和传输队列，包含传输中、排队中和已完成的任务](images/transfer.png)
 
-**两台 Linux 服务器之间**也能直接复制文件，文件内容无需经过 Windows 电脑。使用前请确认[直传条件](docs/quick-start.zh-CN.md#服务器直传)。
+「服务器直传」支持在**同一台 Linux 服务器的两个目录间复制**，也支持在两台网络互通的 Linux 服务器之间直传。文件内容无需经过 Windows 电脑。使用前请确认[直传条件](docs/quick-start.zh-CN.md#服务器直传)。
 
 ## 配置与隐私
 

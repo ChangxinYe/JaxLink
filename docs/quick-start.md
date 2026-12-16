@@ -4,7 +4,9 @@
 
 Download and run `JaxLink-Setup-x64.exe` from [Releases](https://github.com/ChangxinYe/JaxLink/releases). Review the license and privacy notice, install for your Windows user account and open JaxLink from the Start menu. Only connect to devices you have permission to manage. The current client uses Simplified Chinese.
 
-Before upgrading, finish transfers and exit JaxLink. Run the new installer to update. Uninstalling through Windows Settings leaves local profiles and saved credentials intact. See **关于 JaxLink → 隐私说明** (About → Privacy) for cleanup instructions.
+To upgrade, finish transfers, exit JaxLink and run the new installer. Check the installed and target versions, then choose **立即更新** (Update now). If the versions match, the button reads **重新安装** (Reinstall). Open **关于 JaxLink → 本次更新** (About → What's new) to review the changes.
+
+Upgrading or uninstalling through Windows Settings leaves local profiles and saved credentials intact. See **关于 JaxLink → 隐私说明** (About → Privacy) for cleanup instructions.
 
 ## Connect to Ubuntu
 
@@ -31,15 +33,20 @@ Suppose you normally use `ssh -p 2222 demo@lab.example.org`. Replace these sampl
 
 Choose **文件传输** (File transfer). The left pane is local; the right pane is remote. Open the destination folder, then select files or folders on the other side. Choose **上传选中项** (Upload) or **下载选中项** (Download). Use **暂停** (Pause), **继续** (Resume), **取消任务** (Cancel) or **重试** (Retry) in the queue. Closing the transfer window cancels unfinished jobs.
 
+Double-click a yellow folder to open it. Double-click `..` at the top of the list to go up one level. This row stays out of transfers and deletions, even when you select all.
+
 ![SFTP browser with the transfer queue](../images/transfer.png)
 
 Remote items moved using **删除（可还原）** still occupy space. Open **回收区** (Recovery area) in the original directory to restore them. Resolve any name conflicts first.
 
 ## Direct transfer
 
-Choose **服务器直传** and connect to two Linux servers. Open the folders and select the source items. Use the arrow pointing toward the destination. Check the receiving host, path and temporary listening port before starting.
+Choose **服务器直传** (Direct transfer). Each Linux host needs SSH, SFTP, permission to run commands and Python 3.8+ with SSL support.
 
-Both hosts need SSH, SFTP, permission to run commands and Python 3.8+ with SSL support. The sender must reach the receiving port directly. Being able to reach both servers from your PC does not guarantee this. There is no automatic fallback through your PC.
+- **One server.** Select the same profile in both panes and connect each side. Open different folders. JaxLink copies on the server using the same SSH account, without opening a transfer port. A folder cannot be copied into itself or any of its subfolders.
+- **Two servers.** Connect one host in each pane. Check the receiving host and temporary listening port. The sender must be able to reach that port directly, even if your PC can connect to both hosts. JaxLink does not fall back to routing files through your PC.
+
+Select the source items, click the arrow pointing toward the destination and confirm the paths. JaxLink keeps the originals and stops on a name conflict. Use the queue to pause, resume or cancel a copy.
 
 ## Backups and feedback
 

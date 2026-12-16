@@ -2,6 +2,17 @@
 
 [English home](README.md) · [中文首页](README.zh-CN.md) · [Releases](https://github.com/ChangxinYe/JaxLink/releases)
 
+## [0.1.1](https://github.com/ChangxinYe/JaxLink/releases/tag/v0.1.1) · Preview / 测试版
+
+Windows x64 · `JaxLink-Setup-x64.exe`
+
+| English | 简体中文 |
+| --- | --- |
+| Copy files and folders between directories on one Linux server using the same SSH account. Pause, resume or cancel the copy in the queue. | 使用同一 SSH 账号在同一台 Linux 服务器的不同目录间复制文件和文件夹。支持暂停、继续和取消。 |
+| Double-click `..` at the top of a file list to go up one level. Folders now have yellow icons. | 双击文件列表顶部的 `..` 返回上一级目录。文件夹改用黄色图标。 |
+| The installer shows the installed and target versions and distinguishes upgrades from reinstalls. | 安装向导显示当前版本和目标版本，区分升级和同版本重装。 |
+| Open About to see what's new in the installed version. | 在「关于 JaxLink」中查看「本次更新」。 |
+
 ## 0.1.0 · Preview / 测试版
 
 Windows x64 · `JaxLink-Setup-x64.exe`
